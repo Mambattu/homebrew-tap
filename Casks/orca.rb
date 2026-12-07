@@ -1,9 +1,9 @@
 cask "orca" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.4.284"
-  sha256 arm:   "77e13a00a0465119cac1cd38dcdde9b5dbc1def1499ddd7eee26258674d7b692",
-         intel: "953e3960f5d6196952dcb4cdee85188253e8029b97943617b4883a0c12ce6102"
+  version "1.4.292"
+  sha256 arm:   "2f4e51cbf6c12d781fcd7b6ba01994888f3eaf5dd93f998fb78034ac46d71205",
+         intel: "88d40e0442d67fc29cf552b5fefc8db61d330bd139eb0424c000fdb6d362c68b"
 
   url "https://github.com/Mambattu/orca/releases/download/v#{version}/orca-macos-#{arch}.dmg"
   name "Orca"

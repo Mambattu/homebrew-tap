@@ -1,6 +1,6 @@
 cask "vicinae-mambattu" do
-  version "0.31.2.1"
-  sha256 "d165b2525c95e59dd887bd6fe16b56c98b0452b1922b445ddb23bf2d2d6c4311"
+  version "0.31.2.2"
+  sha256 "f48ea91fb813f9d0bb0396e75de912dd6f79441a9cb8eee42bdcc47c04896d08"
 
   url "https://github.com/Mambattu/vicinae/releases/download/v#{version}/Vicinae.dmg"
   name "Vicinae"
